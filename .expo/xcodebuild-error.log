@@ -1,0 +1,5 @@
+2025-07-30 11:41:18.234 xcodebuild[13661:103217271]  DVTDeviceOperation: Encountered a build number "" that is incompatible with DVTBuildVersion.
+2025-07-30 11:41:19.081 xcodebuild[13661:103217213] [MT] DVTDeviceOperation: Encountered a build number "" that is incompatible with DVTBuildVersion.
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, id:15F8D86B-AB48-45A0-AD84-A095C8215580, OS:18.1, name:iPhone 16 Pro }
+{ platform:iOS Simulator, id:15F8D86B-AB48-45A0-AD84-A095C8215580, OS:18.1, name:iPhone 16 Pro }

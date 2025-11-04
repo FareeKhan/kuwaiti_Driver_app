@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyD0fdYAVfGIC_CTufQ2Q_U4bhUENC3B4Zo</string>
+	<key>GCM_SENDER_ID</key>
+	<string>16678799537</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.cyberpixel.kuwaitideliveryapp</string>
+	<key>PROJECT_ID</key>
+	<string>skcosmetics-delivery</string>
+	<key>STORAGE_BUCKET</key>
+	<string>skcosmetics-delivery.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:16678799537:ios:0d933c8e0f5376b0487a90</string>
+</dict>
+</plist>
